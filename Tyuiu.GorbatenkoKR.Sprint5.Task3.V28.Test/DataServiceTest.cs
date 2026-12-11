@@ -12,7 +12,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task3.V28.Test
 
             string res = ds.SaveToFileTextData(x);
 
-            string expected = "-1";
+            string expected = "AAAAAAAA8L8=";
 
             Assert.AreEqual(expected, res);
         }

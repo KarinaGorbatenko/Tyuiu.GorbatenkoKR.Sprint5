@@ -15,7 +15,8 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task3.V28.Lib
                 writer.Write(result);
             }
 
-            return result.ToString();
+            byte[] fileBytes = File.ReadAllBytes(path);
+            return Convert.ToBase64String(fileBytes);
         }
     }
 }
