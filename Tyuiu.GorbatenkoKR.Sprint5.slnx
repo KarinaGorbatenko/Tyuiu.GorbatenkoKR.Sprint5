@@ -9,4 +9,9 @@
     <Project Path="Tyuiu.GorbatenkoKR.Sprint5.Task1.V14.Test/Tyuiu.GorbatenkoKR.Sprint5.Task1.V14.Test.csproj" />
     <Project Path="Tyuiu.GorbatenkoKR.Sprint5.Task1.V14/Tyuiu.GorbatenkoKR.Sprint5.Task1.V14.csproj" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint5.Task2.V18.Lib/Tyuiu.GorbatenkoKR.Sprint5.Task2.V18.Lib.csproj" />
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint5.Task2.V18.Test/Tyuiu.GorbatenkoKR.Sprint5.Task2.V18.Test.csproj" />
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint5.Task2.V18/Tyuiu.GorbatenkoKR.Sprint5.Task2.V18.csproj" />
+  </Folder>
 </Solution>
