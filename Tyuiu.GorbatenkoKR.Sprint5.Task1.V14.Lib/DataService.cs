@@ -19,13 +19,16 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task1.V14.Lib
                 {
                     double fx = (Math.Sin(x) / (x + 1.7)) - Math.Cos(x) * 4 * x - 6;
                     double roundedFx = Math.Round(fx, 2);
+                   
                     sb.AppendLine(roundedFx.ToString());
                 }
             }
 
-            File.WriteAllText(path, sb.ToString());
+            string result = sb.ToString().TrimEnd();
 
-            return sb.ToString();
+            File.WriteAllText(path, result);
+
+            return result;
         }
     }
 }
