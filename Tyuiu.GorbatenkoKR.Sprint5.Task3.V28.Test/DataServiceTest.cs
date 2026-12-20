@@ -8,13 +8,10 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task3.V28.Test
         public void ValidSaveToFileTextData()
         {
             DataService ds = new DataService();
-            int x = 3;
 
-            string res = ds.SaveToFileTextData(x);
+            string res = ds.SaveToFileTextData(3);
 
-            string expected = "AAAAAAAA8L8=";
-
-            Assert.AreEqual(expected, res);
+            Assert.AreEqual("AAAAAAAA8L8=", res);
         }
     }
 }
