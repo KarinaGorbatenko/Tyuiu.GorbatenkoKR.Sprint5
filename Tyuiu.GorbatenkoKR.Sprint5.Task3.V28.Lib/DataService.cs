@@ -5,25 +5,24 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task3.V28.Lib
     {
         public string SaveToFileTextData(int x)
         {
-            double y = -0.25 * (Math.Pow(x, 3) -
-3 * Math.Pow(x, 2) + 4);
+            double y = -0.25 * (Math.Pow(x, 3)
+            - 3 * Math.Pow(x, 2) + 4);
 
-            y = Math.Round(y, 3);
+            double result = Math.Round(y, 3);
 
             string path = Path.Combine(
                 Path.GetTempPath(),
                 "OutPutFileTask3.bin");
 
-            using (FileStream fs = new FileStream(
-                path, FileMode.Create))
-            using (BinaryWriter writer = new BinaryWriter(fs))
+            using (BinaryWriter writer = new BinaryWriter(
+                File.Open(path, FileMode.Create)))
             {
-                writer.Write(y);
+                writer.Write(result);
             }
 
-            byte[] bytes = File.ReadAllBytes(path);
+            byte[] fileBytes = File.ReadAllBytes(path);
 
-            return Convert.ToBase64String(bytes);
+            return Convert.ToBase64String(fileBytes);
         }
     
     }

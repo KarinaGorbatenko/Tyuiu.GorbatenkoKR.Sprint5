@@ -11,7 +11,9 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task3.V28.Test
 
             string res = ds.SaveToFileTextData(3);
 
-            Assert.AreEqual("AAAAAAAA8L8=", res);
+            string expected = "AAAAAAAA8L8=";
+
+            Assert.AreEqual(expected, res);
         }
     }
 }
