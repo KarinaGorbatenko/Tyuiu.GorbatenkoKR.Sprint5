@@ -9,11 +9,12 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task3.V28.Test
         {
             DataService ds = new DataService();
 
-            string res = ds.SaveToFileTextData(3);
+            byte[] res = ds.SaveToFileTextData(3);
 
-            string expected = "AAAAAAAA8L8=";
+            byte[] expected =
+                Convert.FromBase64String("AAAAAAAA8L8=");
 
-            Assert.AreEqual(expected, res);
+            CollectionAssert.AreEqual(expected, res);
         }
     }
 }
