@@ -10,14 +10,12 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task7.V2.Lib
 
             string result = Regex.Replace(text, @"\d", "*");
 
-            string directory = Path.GetDirectoryName(path);
-
-            string outputPath = Path.Combine(
-                directory,
+            string tempPath = Path.Combine(
+                Path.GetTempPath(),
                 "OutPutDataFileTask7V2.txt"
             );
 
-            File.WriteAllText(outputPath, result);
+            File.WriteAllText(tempPath, result);
 
             return result;
         }
