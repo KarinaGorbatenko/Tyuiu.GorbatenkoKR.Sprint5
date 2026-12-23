@@ -14,7 +14,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task7.V2.Test
                 "TestTask7V2.txt"
             );
 
-            string expected = "*** Привет, это тестовая строка ***.";
+            string expected = "### Привет, это тестовая строка ###.";
 
             File.WriteAllText(
                 path,

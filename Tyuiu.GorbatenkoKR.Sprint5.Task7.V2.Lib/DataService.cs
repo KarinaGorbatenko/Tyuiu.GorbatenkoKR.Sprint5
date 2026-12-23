@@ -8,7 +8,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint5.Task7.V2.Lib
         {
             string text = File.ReadAllText(path);
 
-            string result = Regex.Replace(text, @"\d", "*");
+            string result = Regex.Replace(text, @"\d", "#");
 
             string tempPath = Path.Combine(
                 Path.GetTempPath(),
